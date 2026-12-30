@@ -1,5 +1,5 @@
 "use strict";
-// ===== Autos 2050 =====
+// ===== Autos =====
 const ERF={flitzer:"#ff5a3c",rennwagen:"#f2b81e",zukunftsauto:"#eef3f6"};
 function loft(k,P,N=30,M=22,e=.62){return geo(k,()=>{const V=[],I=[],cu=P[0].map((_,j)=>new THREE.CatmullRomCurve3(P.map((p,i)=>new THREE.Vector3(i,p[j],0)),false,"catmullrom",.4));for(let i=0;i<=N;i++){const t=i/N,[X,w,a,b]=cu.map(c=>c.getPoint(t).y);for(let j=0;j<M;j++){const f=j/M*PI*2,c=Math.cos(f),s=Math.sin(f),z=Math.sign(c)*Math.pow(Math.abs(c),e)*w*(s>0?1-.18*s:1),y=(a+b)/2+Math.sign(s)*Math.pow(Math.abs(s),e)*(b-a)/2;V.push(X,y,z);if(i){const q=(i-1)*M,r=i*M,n=(j+1)%M;I.push(q+j,r+n,r+j,q+j,q+n,r+n)}}}const g=new THREE.BufferGeometry();g.setAttribute("position",new THREE.Float32BufferAttribute(V,3));g.setIndex(I);g.computeVertexNormals();return g})}
 function rennauto3(fa,typ="flitzer"){const w=new THREE.Group(),k=gruppe(w),f=mat(fa,{g:130}),gl=mat("#0f1a24",{g:160}),dk=mat("#1b222b",{g:60}),li=c=>geo("lm"+c,()=>new THREE.MeshBasicMaterial({color:c})),tk=li(0x35ffd0),ro=li(0xff3048),we=li(0xfff6d8);

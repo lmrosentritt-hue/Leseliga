@@ -1,5 +1,5 @@
 "use strict";
-// ===== Figur 2050: realistische 3D-Figur mit Skelett. Körperbasis: MakeHuman (CC0), Kleidung/Haare/Zubehör eigen. =====
+// ===== Figur: realistische 3D-Figur mit Skelett. Körperbasis: MakeHuman (CC0), Kleidung/Haare/Zubehör eigen. =====
 const FARB={Braun:"#5a3822",Schwarz:"#1a1614",Blond:"#c99a4b",Rot:"#a83a1e",Blau:"#2a8de0",Grün:"#2fae5a",Silber:"#c9d2da"},AUGF={Braun:"#6b4022",Blau:"#3f86c4",Grün:"#4f9a52",Grau:"#7f8d99",Türkis:"#19f0d8"},HAUTF=["#f0c3a2","#e0a583","#c98a62","#a5693f","#7a4a2c","#55321f"],
  KLF={Schwarz:"#1c222b",Weiß:"#e9edf0",Rot:"#d8383f",Blau:"#2459d8",Grün:"#1f9d5a",Türkis:"#0f9f95",Orange:"#ff7a1c",Lila:"#6a4fd0",Gelb:"#f2b81e",Grau:"#6b7684"};
 const LOOK0={haar:"Braun",fris:"kurz",auge:"Braun",haut:1,ober:"hoodie",oberF:"Rot",hose:"hose",hoseF:"Schwarz",schuhF:"Weiß",acc:{}};

@@ -1,5 +1,5 @@
 "use strict";
-// ===== Welt 2050: gebackenes Licht, echte Bewegung (Fluss, Wasserfall, Autos, Drohnen, Windräder, Wolken, Inseln) =====
+// ===== Welt: gebackenes Licht, echte Bewegung (Fluss, Wasserfall, Autos, Drohnen, Windräder, Wolken, Inseln) =====
 const bildW=n=>{const i=new Image();i.src=n;return i},WTB=bildW("welt_bauten.webp"),WTG=bildW("welt_gelaende.webp");
 let W5=null,beatT=0;
 // Takt: läuft mit der Musik, sonst ruhig weiter
